@@ -24,7 +24,7 @@ Allow climbers to track data about their climbs and compare that data to other c
 ####For each climb, we will track:
 * Definitely:
     * Climber identifier
-    * Date/Time
+    * Date/time
     * Route identifier
     * Climb duration (in hr:mi:se)
     * # of falls
