@@ -21,12 +21,14 @@ Allow climbers to track data about their climbs and compare that data to other c
 * Compare themselves with other climbers
 * Compare their own progress over time
 
-####For each climb, we need to track:
-* Climber identifier
-* Date/Time
-* GPS Location
-* Route Identifier
-* Climb duration (in hr:mi:se)
-* # of falls
-* Force of falls
-* Climb distance (in feet or meters)
+####For each climb, we will track:
+* Definitely:
+    * Climber identifier
+    * Date/Time
+    * Route Identifier
+    * Climb duration (in hr:mi:se)
+    * # of falls
+* Maybe:
+    * GPS Location
+    * Climb distance (in feet or meters)
+    * Force of falls
