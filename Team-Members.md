@@ -1,4 +1,4 @@
-# Class Team Members
+## Class Team Members
 * Kevin Reece
 * Connor Smith
 * Jordan Millard
@@ -9,7 +9,7 @@
 
 
 
-# Out of Class Consultants
+## Out of Class Consultants
 * Hunter Hofstrand
 * Matt Killian
 * Kyle Brown
