@@ -1,7 +1,9 @@
 #### Caleb (1/16/2016)
+```
 Laser distance measurement - Could make it possible to do measurements outside.
 http://www.transcat.com/media/pdf/cordex-laser-distance-meters.pdf
 Could you use some form of sensor attached to part of the rope, this could measure the distance that the rope has travelled?
+```
 
 #### Connor (1/15/2016)
 ```
