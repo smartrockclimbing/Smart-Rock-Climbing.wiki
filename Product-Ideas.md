@@ -32,3 +32,4 @@ Allow climbers to track data about their climbs and compare that data to other c
     * GPS Location
     * Climb distance (in feet or meters)
     * Force of falls
+    * Completion status (On-sight, flash, red-point, attempt)
