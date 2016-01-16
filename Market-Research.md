@@ -11,6 +11,7 @@
     * No app component
     * Requires data (internet connection) to send data to servers for cloud-based computations
 * http://www.climbax.co.uk/
+
 ####The Whipper
 * Small device on harness measures climbing performance
 * Strengths:
