@@ -1,8 +1,10 @@
 ####Goal
 Allow climbers to track data about their climbs and compare that data to other climbers.
 
-###Gathering Data
+###Requirements
 
-###Storing Data
+####Gather Data
 
-###Presenting Data
+####Store Data
+
+####Present Data
