@@ -4,7 +4,15 @@ Allow climbers to track data about their climbs and compare that data to other c
 ###Requirements
 
 ####Gather Data
+* Single sensor on climber
+* Sensor on climber paired with other 'beacons'
+* Camera tracking climber
 
 ####Store Data
+* On climber's phone
+* On server
+* Both
 
 ####Present Data
+* Native apps for quick reference
+* Website for non-mobile viewing
