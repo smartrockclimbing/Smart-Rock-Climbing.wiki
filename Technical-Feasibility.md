@@ -1,4 +1,4 @@
-`Dead reckoning:
+Dead reckoning:
 	- find current position based off previous one
 	- HARD: must integrate acceleration twice
 		- gets rid of some of the noise (good!)
@@ -29,4 +29,4 @@ Text explanation
 Dead reckoning
 	https://en.wikipedia.org/wiki/Dead_reckoning
 Kalman filter
-	https://en.wikipedia.org/wiki/Kalman_filter`
+	https://en.wikipedia.org/wiki/Kalman_filter
