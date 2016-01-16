@@ -1,6 +1,7 @@
 ####Goal
 Allow climbers to track data about their climbs and compare that data to other climbers.
 
+###Our product needs to:
 ####Gather Data
 * Single sensor on climber
 * Sensor on climber paired with other 'beacons'
