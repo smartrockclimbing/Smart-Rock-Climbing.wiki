@@ -14,3 +14,10 @@
         * **Lead/Sport**: Climbers attach their rope to pre-installed anchors as they climb
         * **Traditional (trad)**: Climbers place their own protection as they climb
 * Rating system
+    * 5.0-5.9
+    * 5.10a-5.10d
+    * 5.11a-5.11d
+    * 5.12a-5.12d
+    * 5.13a-5.13d
+    * 5.14a-5.14d
+    * 5.15a-5.15c
