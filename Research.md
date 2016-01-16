@@ -1,4 +1,4 @@
 ##Research Pages
 * [[Market Research]]
-* [[Technology Research]]
+* [[Technical Research]]
 * [[User Research]]
