@@ -20,3 +20,13 @@
     * The product doesn't exist yet
     * The website is vague about what exactly it will track
 * https://thewhipper.com/
+
+####Track Your Climb
+* "A simple indoor climbing tracker"
+* Strengths:
+    * Already in beta use
+    * Tracks type of climb and rating
+* Weaknesses:
+    * Requires manual input of climbing data
+    * Doesn't track time, distance, or falls
+* http://trackyourclimb.com/index.php
