@@ -1,4 +1,4 @@
-### Connor (1/15/2016)
+#### Connor (1/15/2016)
 ```
 Dead reckoning:
 	- find current position based off previous one
