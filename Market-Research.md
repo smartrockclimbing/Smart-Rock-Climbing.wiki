@@ -32,14 +32,11 @@
 * http://trackyourclimb.com/index.php
 
 ##Market Size
-http://psyched2climb.com/2015/02/26/how-fast-does-indoor-climbing-grow-in-the-us-how-many-climbers-are-in-the-us/
-http://climbing.about.com/od/learnhowtoclimb/fl/How-Many-Climbers-are-in-the-United-States.htm
-http://www.climbingbusinessjournal.com/2014-climbing-gyms-trends/
-http://www.ibisworld.com/industry/indoor-climbing-walls.html
-http://www.climbingbusinessjournal.com/why-climbing-comps-will-be-the-future/
+* http://psyched2climb.com/2015/02/26/how-fast-does-indoor-climbing-grow-in-the-us-how-many-climbers-are-in-the-us/
+* http://climbing.about.com/od/learnhowtoclimb/fl/How-Many-Climbers-are-in-the-United-States.htm
+* http://www.climbingbusinessjournal.com/2014-climbing-gyms-trends/
+* http://www.ibisworld.com/industry/indoor-climbing-walls.html
+* http://www.climbingbusinessjournal.com/why-climbing-comps-will-be-the-future/
+
 ####Summarized Findings
 The market is small. 500,000 active climbers. Active meaning that they climb regularly. Assuming %100 market saturation, you would have little in the way of future sales
-Technical Research
-Laser distance measurement - Could make it possible to do measurements outside.
-http://www.transcat.com/media/pdf/cordex-laser-distance-meters.pdf
-Could you use some form of sensor attached to part of the rope, this could measure the distance that the rope has travelled?
