@@ -1,7 +1,7 @@
     {
       "user": {
         "user_id": 111111111,
-        "user_name": "Test User Name",
+        "full_name": "Full Name",
         "email": "testname@email.com",
         "username": "testname",
         "password": "jibberish"
