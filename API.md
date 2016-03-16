@@ -2,26 +2,26 @@
     // Routes
     ////////////////////////////////////////////////////////////
 
-	# Users
-	POST   /users/                     controllers.UserController.createUser()
-	POST   /users/login                controllers.UserController.login()
-	PUT    /users/:id                  controllers.UserController.updateUser(id: Long)
-	GET    /users/:id                  controllers.UserController.getProfile(id: Long)
-	DELETE /users/:id                  controllers.UserController.deleteUser(id: Long)
+    # Users
+    POST   /users/                     controllers.UserController.createUser()
+    POST   /users/login                controllers.UserController.login()
+    PUT    /users/:id                  controllers.UserController.updateUser(id: Long)
+    GET    /users/:id                  controllers.UserController.getProfile(id: Long)
+    DELETE /users/:id                  controllers.UserController.deleteUser(id: Long)
 
-	# Climbs
-	POST   /climbs/                   controllers.ClimbController.createClimb()
-	GET    /climbs/:id                controllers.ClimbController.getClimbById(id: Long)
-	GET    /climbs/:start/:end        controllers.ClimbController.getClimbsInRange(start, end)
-	GET    /climbs/                   controllers.ClimbController.getAllClimbs()
-	DELETE /climbs/:id                controllers.ClimbController.deleteClimb(id: Long)
+    # Climbs
+    POST   /climbs/                   controllers.ClimbController.createClimb()
+    GET    /climbs/:id                controllers.ClimbController.getClimbById(id: Long)
+    GET    /climbs/:start/:end        controllers.ClimbController.getClimbsInRange(start, end)
+    GET    /climbs/                   controllers.ClimbController.getAllClimbs()
+    DELETE /climbs/:id                controllers.ClimbController.deleteClimb(id: Long)
 
-	# Routes
-	POST   /routes/                   controllers.RouteController.createRoute()
-	GET    /routes/:id                controllers.RouteController.getRouteById(id: Long)
-	GET    /routes/:location          controllers.RouteController.getRouteByGPS(location: Long)
-	GET    /routes/                   controllers.RouteController.getAllRoutes()
-	DELETE /routes/:id                controllers.RouteController.deleteRoute(id: Long)
+    # Routes
+    POST   /routes/                   controllers.RouteController.createRoute()
+    GET    /routes/:id                controllers.RouteController.getRouteById(id: Long)
+    GET    /routes/:lat/:long         controllers.RouteController.getRouteByGPS(lat, long)
+    GET    /routes/                   controllers.RouteController.getAllRoutes()
+    DELETE /routes/:id                controllers.RouteController.deleteRoute(id: Long)
 
     ////////////////////////////////////////////////////////////
     // Users Controller
