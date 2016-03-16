@@ -3,11 +3,11 @@
     ////////////////////////////////////////////////////////////
 
     # Users
-    POST   /users/                     controllers.UserController.createUser()
-    POST   /users/login                controllers.UserController.login()
-    PUT    /users/:id                  controllers.UserController.updateUser(id: Long)
-    GET    /users/:id                  controllers.UserController.getProfile(id: Long)
-    DELETE /users/:id                  controllers.UserController.deleteUser(id: Long)
+    POST   /users/                    controllers.UserController.createUser()
+    POST   /users/login               controllers.UserController.login()
+    PUT    /users/:id                 controllers.UserController.updateUser(id: Long)
+    GET    /users/:id                 controllers.UserController.getProfile(id: Long)
+    DELETE /users/:id                 controllers.UserController.deleteUser(id: Long)
 
     # Climbs
     POST   /climbs/                   controllers.ClimbController.createClimb()
